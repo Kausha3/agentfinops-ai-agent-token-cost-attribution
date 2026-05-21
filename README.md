@@ -2,6 +2,8 @@
 
 AI agent token cost attribution and chargeback for Claude Code, Cursor, Codex, OpenAI API, and Amazon Bedrock.
 
+This project is not affiliated with Anthropic, Cursor, OpenAI, or Amazon Web Services. Product and vendor names are used descriptively for integration targets.
+
 ## What is included
 
 - Production-shaped Next.js dashboard for team, repo, ticket, and vendor spend.
@@ -32,8 +34,8 @@ Copy `.env.example` to `.env.local`, then set the relevant secrets:
 ```bash
 AGENTFINOPS_API_TOKEN="replace-me"
 AGENTFINOPS_DEMO_MODE="false"
-ANTHROPIC_ADMIN_API_KEY="sk-ant-admin..."
-OPENAI_ADMIN_API_KEY="sk-..."
+ANTHROPIC_ADMIN_API_KEY=""
+OPENAI_ADMIN_API_KEY=""
 AWS_REGION="us-east-1"
 BEDROCK_LOG_GROUP_NAME="/aws/bedrock/modelinvocations"
 CURSOR_SHIM_SHARED_SECRET="replace-me"
@@ -60,3 +62,7 @@ node scripts/cursor-shim.mjs
 - `GET /api/export/chargeback`: CSV export for finance.
 - `GET /api/connectors/status`: integration readiness.
 - `POST /api/ingest/usage`: token-authenticated session ingest.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
